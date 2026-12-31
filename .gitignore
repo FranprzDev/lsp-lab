@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local config
+.env
+.env.*
+secrets/
+
+# Local run artifacts
+outputs/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.npy
+*.npz
+*.mp4
+*.webm
+*.mov
+*.log
+
+# Keep documentation media if it is ever added
+!docs/**/*.mp4
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
